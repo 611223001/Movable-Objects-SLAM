@@ -4,6 +4,8 @@
 
 ![Demo GIF](show/MO_SLAM(object-move).gif)
 
+![Demo GIF2](show/論文示意動畫.gif)
+
 ## Installation
 
 ```shell
